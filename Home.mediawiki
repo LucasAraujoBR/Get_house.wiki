@@ -16,7 +16,6 @@ entity "credentials" as credentials{
     --
     *key: varchar(255)
     *secret: varchar(255)
-
     --
     *created_at : timestamp
     *updated_at : timestamp
@@ -28,7 +27,6 @@ entity "interests" as interests{
     *bedroom: int
     *living room: int
     *price: int
-
     --
     *created_at : timestamp
     *updated_at : timestamp
