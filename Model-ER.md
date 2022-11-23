@@ -1,4 +1,4 @@
-
+```plantuml
 entity "clients" as clients {
     *id : uuid <<PK>>
     --
